@@ -246,7 +246,7 @@
 
 - term: Power user
   description: |
-    Codewars' users gain honor in different ways. Doing so, they progressively unlock some [privileges](references/gamification/privileges), hence "powers".
+    A user who actively uses Codewars features beyond training, such as authoring or translating kata and maintaining existing content. Some of these activities require [privileges](/gamification/privileges/) earned through honor.
   acronym: PU
 
 - term: Preloaded (code/section)
