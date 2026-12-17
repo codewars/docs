@@ -24,13 +24,13 @@ For example:
 ### 7 Kyu
 
 7 kyu kata are tasks for programmers with more experience than total beginners but are still relatively new to computer science.  
-The kata on this level should generaly test the user's knowledge of the core language and API.
+The kata on this level should generally test the user's knowledge of the core language and API.
 
 Some notable 7 kyu kata categories include:
 - Iterating over [arrays](https://www.codewars.com/kata/53d32bea2f2a21f666000256), [numbers](https://www.codewars.com/kata/5300901726d12b80e8000498),or [strings](https://www.codewars.com/kata/54ff3102c1bad923760001f3) to return a specified [quantity](https://www.codewars.com/kata/57a1d5ef7cb1f3db590002af) or [subset](https://www.codewars.com/kata/53dbd5315a3c69eed20002dd).  
 - [Algorithms](https://www.codewars.com/kata/56a6ce697c05fb4667000029) that aren't performance-intensive.
 - Basic [logical](https://www.codewars.com/kata/5cb9dc6f98b230001cbe2cea), [functional](https://www.codewars.com/kata/5413759479ba273f8100003d), or [object-oriented](https://www.codewars.com/kata/513f887e484edf3eb3000001) concepts. <!-- I felt like I should include some of the proof-languages in here -->
-- [Basic Regular Expressions](https://www.codewars.com/kata/6361bdb5d41160000ee6db86).<!--shameless self promotion :-)-->
+- [Basic Regular Expressions](https://www.codewars.com/kata/6361bdb5d41160000ee6db86).<!--shameless self-promotion :-)-->
 
 ## Yellow (Intermediate)
 
@@ -55,7 +55,7 @@ At this level, a trainee is expected to have a general grasp of the language the
 - Implementing a [small interpreter](https://www.codewars.com/kata/58678d29dbca9a68d80000d7) from a language specification.
 - [Advanced string manipulation](https://www.codewars.com/kata/54a91a4883a7de5d7800009c) and a strong knowledge of [Regular Expressions](https://www.codewars.com/kata/52e1476c8147a7547a000811).
 
-## Blue (Advanced) <!-- I felt that "competent" was a tad bit harsh; That would imply anybody less then 4 kyu arn't capable or statisfactory -->
+## Blue (Advanced) <!-- I felt that "competent" was a tad bit harsh; that would imply anybody below 4 kyu isn't capable or satisfactory. -->
 
 ### 4 Kyu
 
@@ -63,7 +63,7 @@ At this level, a trainee is expected to have a general grasp of the language the
 At this level, the kata begins to take some serious thought to complete.
 They include tasks that may handle:
 
-- Complex algorithms that require both [speed](https://www.codewars.com/kata/621f89cc94d4e3001bb99ef4) and [efficency](https://www.codewars.com/kata/5254ca2719453dcc0b00027d).
+- Complex algorithms that require both [speed](https://www.codewars.com/kata/621f89cc94d4e3001bb99ef4) and [efficiency](https://www.codewars.com/kata/5254ca2719453dcc0b00027d).
 - Converting between [Roman numerals and integers](https://www.codewars.com/kata/51b66044bce5799a7f000003) or [formatting durations](https://www.codewars.com/kata/52742f58faf5485cae000b9a) according to detailed rules.
 - [Problem-solving katas](https://www.codewars.com/kata/529bf0e9bdf7657179000008) that require thought investment.
 - Understanding [intricate project requirements](https://www.codewars.com/kata/62e068c14129156a2e0df46a).
@@ -83,7 +83,7 @@ Such challenges are:
 
 ### 2 Kyu
 
-2 kyu kata represent a professional programming level. Tasks at these levels start to become mini-projects, as each of the requirements for the main solution becomes challanges of their own. At this level, kata requires a mature understanding of several intricate programming concepts - concepts such as:
+2 kyu kata represent a professional programming level. Tasks at these levels start to become mini-projects, as each requirement for the main solution becomes a challenge of its own. At this level, kata requires a mature understanding of several intricate programming concepts - concepts such as:
 
 - Extreme-[performance](https://www.codewars.com/kata/5a5072a6145c46568800004d), [efficiency](https://www.codewars.com/kata/5908242330e4f567e90000a3), or [math](https://www.codewars.com/kata/5a331ea7ee1aae8f24000175) heavy algorithms.
 - Engineering complete [games](https://www.codewars.com/kata/5679d5a3f2272011d700000d) and [puzzles](https://www.codewars.com/kata/5b86a6d7a4dcc13cd900000b) with tricky or exacting rules and requirements. 
