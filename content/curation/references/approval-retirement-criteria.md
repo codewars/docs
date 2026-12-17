@@ -70,6 +70,14 @@ To determine whether a kata is eligible for approval, the following procedure is
 
 To be able to approve a kata, the user needs to have [`Approve Kata` privilege](/gamification/privileges/).
 
+### Rank agreement
+
+Once a kata is approvable, the rank votes decide who can approve it:
+
+- **Agreed:** at least 70% of the rank votes are within 1 kyu of the most-voted rank. Any rank reviewer (6,000+ Honor, menders and moderators) can approve the kata and assign its rank.
+- **Contested:** the rank votes are more split than that. Only a moderator can approve the kata, and they record a reason for the rank they choose. Rank reviewers can flag a contested kata for a moderator.
+- **Too few votes:** the kata doesn't have enough rank votes yet, so nobody can approve it.
+
 ## Auto-Retire
 
 Low-quality kata are automatically retired. Current rules are:
