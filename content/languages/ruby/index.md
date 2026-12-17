@@ -10,6 +10,7 @@ tags: [ruby]
 
 - 2.5
 - 3.0
+- 4.0 (MRI 4.0.6)
 
 ## Test Frameworks
 
@@ -27,7 +28,7 @@ end
 ```
 
 Note that if an assertion message is provided while using RSpec, actual and expected results have to be in that message otherwise the information will not be shown to the user.
-See [`rspec-expectations`](https://rspec.info/documentation/3.10/rspec-expectations/).
+See [`rspec-expectations`](https://rspec.info/documentation/3.13/rspec-expectations/).
 
 Earlier versions use [Codewars Test Framework](https://github.com/Codewars/codewars.com/wiki/Codewars-Ruby-Test-Framework) with similar syntax.
 
@@ -74,6 +75,24 @@ Earlier versions use [Codewars Test Framework](https://github.com/Codewars/codew
 - sinatra (2.1.0)
 - sqlite3 (1.4.2)
 - webmock (3.12.2)
+
+### Ruby MRI 4.0.6
+
+- faker (3.8.0)
+- faraday (2.15.1)
+- mongo (2.26.0)
+- nokogiri (1.19.4)
+- pg (1.7.0)
+- rack (3.2.7)
+- rack-test (2.3.0)
+- redis (4.8.1)
+- rspec (3.13.2)
+- sequel (5.109.0)
+- sinatra (4.2.1)
+- sqlite3 (2.10.2)
+- webmock (3.34.0)
+
+Ruby 3.4 and 4.0 no longer install some standard library gems by default. They are installed here, so kata that require them keep working: abbrev, base64, benchmark, bigdecimal, cgi, csv, drb, fiddle, getoptlong, irb, logger, matrix, mutex_m, net-ftp, net-imap, net-pop, net-smtp, nkf, observer, ostruct, prime, pstore, racc, rdoc, readline, reline, resolv-replace, rexml, rinda, rss and syslog.
 
 ## Services
 

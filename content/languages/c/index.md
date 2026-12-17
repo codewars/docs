@@ -9,8 +9,9 @@ tags: [c]
 ## Versions
 
 - Clang 8 / C18 with glibc (POSIX)
+- Clang 22.1.0 / C23
 
-## Command
+## Command (Clang 8 / C18)
 
 ```bash
 clang \
@@ -26,6 +27,25 @@ clang \
 # Hooks for reporting
     criterion-hooks.o
 ```
+
+## Command (Clang 22.1.0 / C23)
+
+```bash
+clang-22 \
+    -std=c23 \
+# Libraries. See Packages section below for more details.
+    -lm -lcrypto -ldl -pthread -lcriterion -lsqlite3 \
+    -Wall -Wextra \
+# Optional preloaded code
+    preloaded.c \
+# Solution and tests
+    solution.c \
+    tests.c \
+# Hooks for reporting
+    criterion-hooks.o
+```
+
+No optimization flag is set, the same as Clang 8.
 
 ## Test Frameworks
 [Criterion](https://criterion.readthedocs.io/en/master/)
