@@ -10,6 +10,7 @@ tags: [sql]
 - SQLite3
 - Postgres 9.6
 - Postgres 13.0
+- Postgres 18.4
 
 ## Test Frameworks
 

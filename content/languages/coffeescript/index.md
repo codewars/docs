@@ -7,7 +7,8 @@ tags: [coffeescript]
 
 
 ## Versions
-1.12.4
+- 1.12.6
+- 2.7.0
 ## Test Frameworks
 Codewars
 ## Timeout
