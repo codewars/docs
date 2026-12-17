@@ -1,8 +1,9 @@
-<!--TO DO: Still need to ask authors for permission -->
 ---
 title: Kata Ranks
 slug: /curation/references/kata-ranks
 ---
+
+<!--TO DO: Still need to ask authors for permission -->
 
 :::warning
 The rank definitions on this page are being updated, and are subject to change at any time.
@@ -38,9 +39,9 @@ Some notable 7 kyu kata categories include:
 6 kyu kata represents the start of more complex problems and solutions.  At this level, the kata will start to include more advanced algorithmic challenges and more complicated language features. Some examples of these include:
 
 - A grasp of [more lengthy descriptions and requirements](https://www.codewars.com/kata/626d96eb49cb3c7a2f634bbf).
-- A complex [functional](https://www.codewars.com/kata/58aa5d32c9eb04d90b000107) concept or idea.
+- [Number theory](https://www.codewars.com/kata/58aa5d32c9eb04d90b000107) involving prime factorization.
 - [Puzzles](https://www.codewars.com/kata/63753f7f64c31060a564e790) that some require research or experimentation. 
-- Basic [Real World Design Patterns](https://www.codewars.com/kata/5266876b8f4bf2da9b000362).
+- [Formatting output](https://www.codewars.com/kata/5266876b8f4bf2da9b000362) according to several rules.
 - [Algorithms](https://www.codewars.com/kata/541c8630095125aba6000c00) require some thinking, but usually don't expect efficiency. 
 - [Competent use of Regular Expressions](https://www.codewars.com/kata/5e4eb72bb95d28002dbbecde).
 
@@ -51,7 +52,7 @@ At this level, a trainee is expected to have a general grasp of the language the
 
 - Using several [complex language concepts](https://www.codewars.com/kata/62fa7b95eb6d08fa9468b384) to achieve a goal.
 - Advanced [OOP](https://www.codewars.com/kata/515bb423de843ea99400000a) concepts.
-- [Complex Design Patterns](https://www.codewars.com/kata/58678d29dbca9a68d80000d7)
+- Implementing a [small interpreter](https://www.codewars.com/kata/58678d29dbca9a68d80000d7) from a language specification.
 - [Advanced string manipulation](https://www.codewars.com/kata/54a91a4883a7de5d7800009c) and a strong knowledge of [Regular Expressions](https://www.codewars.com/kata/52e1476c8147a7547a000811).
 
 ## Blue (Advanced) <!-- I felt that "competent" was a tad bit harsh; That would imply anybody less then 4 kyu arn't capable or statisfactory -->
@@ -63,7 +64,7 @@ At this level, the kata begins to take some serious thought to complete.
 They include tasks that may handle:
 
 - Complex algorithms that require both [speed](https://www.codewars.com/kata/621f89cc94d4e3001bb99ef4) and [efficency](https://www.codewars.com/kata/5254ca2719453dcc0b00027d).
-- [Advanced design patterns](https://www.codewars.com/kata/51b66044bce5799a7f000003) for [real world applications](https://www.codewars.com/kata/52742f58faf5485cae000b9a)
+- Converting between [Roman numerals and integers](https://www.codewars.com/kata/51b66044bce5799a7f000003) or [formatting durations](https://www.codewars.com/kata/52742f58faf5485cae000b9a) according to detailed rules.
 - [Problem-solving katas](https://www.codewars.com/kata/529bf0e9bdf7657179000008) that require thought investment.
 - Understanding [intricate project requirements](https://www.codewars.com/kata/62e068c14129156a2e0df46a).
 - Tasks that require research of [high-level math equations](https://www.codewars.com/kata/6357205000fba205ed189a52/python).
