@@ -37,4 +37,4 @@ Privileges are earned by reaching a certain level of Honor.
   - The kata is in beta and the author have allowed contribution
   - The kata is approved and unresolved issue/suggestion created over a week ago exists
 
-**‡** Rank reviewers are users with 6,000+ Honor, menders and moderators. They can vote on the rank of a beta kata, with an optional reason that only other rank reviewers and moderators see, and approve it when the rank votes agree. When the rank votes are split, only a moderator can approve the kata. See [approval criteria](/curation/references/approval-retirement-criteria/#rank-agreement).
+**‡** Rank reviewers are users with 6,000+ Honor, menders and moderators. They can vote on the rank of a beta kata, with an optional reason that only other rank reviewers and moderators see, and approve it when the rank votes agree. When the rank votes are split, only a moderator can approve the kata. See [approval criteria](/curation/references/approval-retirement-criteria/#rank-agreement) and [rank votes](/curation/references/approval-retirement-criteria/#rank-votes).
