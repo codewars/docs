@@ -74,15 +74,17 @@ To be able to approve a kata, the user needs to have [`Approve Kata` privilege](
 
 Once a kata is approvable, the rank votes decide who can approve it:
 
-- **Agreed:** at least half of the rank votes are on one rank (the most-voted rank), and the AI's suggested rank, when the kata has one, is within 1 kyu of it. Any rank reviewer (6,000+ Honor, menders and moderators) can approve the kata and assign its rank.
-- **Contested:** anything else, for example when no rank has half the votes, two ranks tie for the most votes, or the AI's suggested rank is more than 1 kyu from the most-voted rank. Only a moderator can approve the kata, and they record a reason for the rank they choose. Rank reviewers can flag a contested kata for a moderator.
+- **Agreed:** either of these holds, and any rank reviewer (6,000+ Honor, menders and moderators) can approve the kata and assign its rank:
+  - at least half of the rank votes are on one rank (the most-voted rank, with no tie), and the AI's suggested rank, when the kata has one, is within 1 kyu of it; or
+  - two neighbouring ranks (for example 6 kyu and 5 kyu) together hold at least 70% of the rank votes, and the AI's suggested rank, when the kata has one, is within 1 kyu of the more-voted of the two (either of them when they're tied).
+- **Contested:** anything else, for example when the votes are spread over several ranks, two distant ranks tie for the most votes, or the AI's suggested rank is more than 1 kyu from where the votes are. Only a mender or moderator can approve the kata, and they record a reason for the rank they choose. Other rank reviewers can flag a contested kata for a moderator or mender.
 - **Too few votes:** the kata doesn't have enough rank votes yet, so nobody can approve it.
 
 ### Rank votes
 
 - Only rank reviewers can vote on the rank of a beta kata, after completing it. Rank votes cast before this rule, by users with less than 6,000 Honor, still count.
 - Everyone who completes a beta kata can still vote on how satisfied they are with it.
-- A rank vote can include an optional one-line reason. Only other rank reviewers and moderators see reasons.
+- A rank vote can include an optional one-line reason. Other rank reviewers and moderators see reasons, and so does the kata's author, without the voter's name. Reasons written before authors could see them stay visible only to rank reviewers and moderators.
 - Rank reviewers see how others voted on a beta kata only after casting their own rank vote, so that the other votes don't sway theirs.
 - The AI's suggested rank is advisory. It never decides a kata's rank on its own.
 
