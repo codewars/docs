@@ -85,7 +85,6 @@ Once a kata is approvable, the rank votes decide who can approve it:
 - Only rank reviewers can vote on the rank of a beta kata, after completing it. Rank votes cast before this rule, by users with less than 6,000 Honor, still count.
 - Everyone who completes a beta kata can still vote on how satisfied they are with it.
 - A rank vote can include an optional one-line reason. Other rank reviewers and moderators see reasons, and so does the kata's author, without the voter's name. Reasons written before authors could see them stay visible only to rank reviewers and moderators.
-- Rank reviewers see how others voted on a beta kata only after casting their own rank vote, so that the other votes don't sway theirs.
 - The AI's suggested rank is advisory. It never decides a kata's rank on its own.
 
 ## Auto-Retire
